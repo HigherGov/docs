@@ -44,14 +44,20 @@ HigherGov integrates data from 60,000+ agencies across the state, local, educati
 #### Search
 
 * **Keywords:** Keywords found in the contract description, document summaries, or other metadata.  Learn more about accepted keyword syntax in the [Search Basics](../highergov-basics/search-basics.md). &#x20;
-* **Agency:** Filter by the state and local agency that issued the opportunity&#x20;
+* **Agency:** Filter by the state and local agency that issued the opportunity
+* **Agency Distribution:** Filter by how widely the agency distributes its opportunities: Low, Moderate, or High. Low distribution generally means opportunities appear on the agency’s own website or less widely used portals; High distribution includes statewide or other widely used portals.
+* **Agency Type:** Filter by agency category, such as municipalities, counties, K–12 education, higher education, hospitals, public utilities, or transportation.
 * **Due Date:** Filter by the current due date of the contract opportunity&#x20;
 * **Date Posted:** Filter by the most recent posting date of the contract&#x20;
-* **Experience:** Filter for recommended opportunities based on a company's prior experience or registration information.   This filter is only available for Federal contractors with a linked profile
+* **Match:** Filter for recommended opportunities based on a company's prior experience or registration information.   This filter is only available for Federal contractors with a linked profile
 * **NAICS:** Six-digit code used to classify businesses by type of economic activity.  Unlike federal agencies, most state and local agencies do not use NAICS codes. However, HigherGov adds these codes to each opportunity for ease of filtering.  Learn more about NAICS codes [here](../reference/analyze-and-select-naics-and-psc-codes.md).&#x20;
 * **PSC / FSC:** Filter by the PSC Code, a four-character code used to describe products, services, and research and development (R\&D) purchased by the federal government.  Note that unlike federal agencies, most state and local agencies do not use PSC codes. However, HigherGov adds these codes to each opportunity.  Learn more about PSC codes [here](../reference/analyze-and-select-naics-and-psc-codes.md)
 * **State:** Filter by the State where the contract will be performed.&#x20;
-* **Value Range:** Filter by the approximate value range of the contract as indicated in the solicitation or based on an AI estimate when a range is not indicated in the solicitation&#x20;
+* **Proximity:** Find opportunities within a geographic area selected on a map. Choose a circle with a radius in miles, a rectangle, or a custom polygon.
+*   **Value Range:** Filter by the approximate value range of the contract as indicated in the solicitation or based on an AI estimate when a range is not indicated in the solicitation \
+    <br>
+
+    <figure><img src="../.gitbook/assets/image (70).png" alt=""><figcaption><p>Proximity Search</p></figcaption></figure>
 
 ## Finding Additional Information and Applying
 

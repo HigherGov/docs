@@ -60,7 +60,7 @@ Includes all contracts posted to DLA's DIBBS systems for the procurement of sust
 * **Agency:** Filter by the federal agency that issued the opportunity&#x20;
 * **Due Date:** Filter by the current due date of the contract opportunity&#x20;
 * **Date Posted:** Filter by the most recent posting date of the contract&#x20;
-* **Experience:** Filter for recommended opportunities based on a company's prior experience or registration information.  &#x20;
+* **Match:** Filter for recommended opportunities based on a company's prior experience or registration information.  &#x20;
 * **FSG / NSG:** Filter by the 1 or 2-character Federal Supply Group or NATO Supply Group &#x20;
 * **NAICS:** Six-digit code used to classify businesses by type of economic activity.  This is the most common filter that federal contractors will use to filter for opportunities relevant to their business.  Learn more about NAICS codes [here](../reference/analyze-and-select-naics-and-psc-codes.md).&#x20;
 * **NSN (NATO Stock Number):** Filter by the 13-digit numeric code used by NATO to identify standardized products&#x20;
