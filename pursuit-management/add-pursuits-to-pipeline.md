@@ -34,11 +34,7 @@ HigherGov has many tools to help to identify potential opportunities.  See one o
 
 You can automatically create new pursuits from Federal and State and Local Contract Opportunity, Forecast Opportunity, DIBBS Opportunity, Grant Opportunity, SBIR Opportunity, IDV Award, Prime Contract Award, and Prime Grant Award pages by selecting the Pipeline dropdown in the upper right of the page and selecting the pipeline you want to add the opportunity to.  This will create a new pursuit and autofill any available information from the opportunity or award.
 
-<div align="left">
-
-<img src="../.gitbook/assets/Screenshot 2022-06-15 015637.png" alt="">
-
-</div>
+<div align="left"><img src="../.gitbook/assets/Screenshot 2022-06-15 015637.png" alt=""></div>
 
 Once you have created a pursuit automatically you can further edit the pursuit by going to _Business Development --> Pursuits_ (or clicking [here](https://www.highergov.com/pursuit/)) and selecting the pursuit you created.
 
@@ -52,9 +48,26 @@ Once you have added some information about the Pursuit and saved, the Bidders an
 
 ### Editing Pursuit Details
 
-Once you have created a pursuit, you can edit it by opening it from the [Pursuit](https://www.highergov.com/pursuit/) search page, making any changes, and saving. &#x20;
+Once you have created a pursuit, you can edit it by opening it from the [Pursuit search page](https://www.highergov.com/pursuit/), making changes, and saving.\
+\
+Each pursuit organizes information into the following tabs:\
+**Main:** Manage core pursuit details, including the owner, pipeline, stage, agency customer, description, tags, key dates, estimated value, P(win), and P(go).
 
-Alternatively, you can also filter and edit key pursuit information in bulk by selecting _Business Development --> Pipelines_ in the sidebar and clicking on the Pursuit tab.  On this tab, you can filter the displayed information by **Pipeline** or **Owner** by using the dropdowns at top and further filter by **Stage** as well as pursuits **Past Due**, **Due Soon**, and **Stale** (not updated recently).  Key pursuit information including Proposal Date, Pursuit Stage, p(win), p(go), and Estimated Value can be quickly updated from this page or you can open the pursuit to edit other information.
+* **Links:** Connect the pursuit to related opportunities, forecasts, recompetes, contract vehicles, NAICS and PSC codes, and government or company contacts.
+* **Docs:** Organize documents and supporting resources using four tabs:
+  * **Yours:** Upload and manage your team’s documents.
+  * **Government:** Access available government documents associated with the linked opportunity.
+  * **Proposals:** View proposals linked to the pursuit.
+  * **External Links:** Save links to documents or resources outside HigherGov.
+* **Discussions:** Start discussion topics and exchange comments with your team.
+* **Activities:** Create and manage tasks and events associated with the pursuit, including owners and due dates.
+* **Roles:** Assign team responsibilities, including Capture Manager, Proposal Manager, Technical Lead, and Pricing Lead.
+* **Subs:** Track potential subcontractors, including their status, proposed scope, workshare, contacts, internal owner, NDA status, teaming agreement status, and notes.
+* **Bidders:** Review potential bidders based on the pursuit’s details. Add opportunity information and save the pursuit to generate recommendations.
+* **Similar:** Discover similar active opportunities based on the pursuit’s details. More complete pursuit information helps improve the relevance of results.
+* **History:** Review saved versions of key pursuit information, including who updated it and when, along with changes to stage, dates, probabilities, and value.
+
+<figure><img src="../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
 
 ### Managing Activities
 
